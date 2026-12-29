@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acacio Mariano — Desenvolvedor de Sistemas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="logo">acacio<span>.dev</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <p class="tag">Olá, eu sou</p>
+      <h1>Acacio Mariano Silva de Brito</h1>
+      <h2 class="typing">
+        <span id="typed"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        Desenvolvedor de Sistemas com atuação em <strong>PHP/Symfony</strong>,
+        integrações e automação. Nos próximos projetos, quero aprofundar meus
+        estudos em <strong>Fortran</strong> e <strong>C/C++</strong>, sem deixar
+        de lado as demais linguagens que fazem parte do meu trabalho.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+      </div>
+      <div class="hero-meta">
+        <span>📍 Brusque – SC, Brasil</span>
+        <span>💼 Disponível para oportunidades</span>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <h2 class="section-title">Sobre</h2>
+      <p class="section-sub">Perfil Profissional</p>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Profissional versátil, autodidata e com atuação em
+            <strong>Desenvolvimento de Sistemas</strong>,
+            <strong>Integração de APIs</strong> e
+            <strong>Infraestrutura de TI</strong>. Experiência na concepção,
+            desenvolvimento e implantação de soluções corporativas utilizando
+            PHP/Symfony, Python, SQL Server e MySQL/MariaDB. Para os próximos
+            projetos, estou direcionando meus estudos também para Fortran e
+            C/C++.
+          </p>
+          <p>
+            Gosto de resolver problemas reais com ferramentas próprias: da
+            automação de processos à criação de instaladores, passando pela
+            manutenção de servidores Linux e Windows Server.
+          </p>
+          <p class="about-note">
+            <em>TEA/TDAH — CID-11: 6A02 e 6A05</em>
+          </p>
+        </div>
+
+        <ul class="about-list">
+          <li>Desenvolvimento web full stack (PHP/Symfony, Twig, Doctrine)</li>
+          <li>Integração de sistemas corporativos via APIs (TOTVS, Asaas, Teceo, Telegram)</li>
+          <li>Automação de processos e criação de scripts e instaladores padronizados</li>
+          <li>Administração de bancos de dados SQL Server e MySQL/MariaDB</li>
+          <li>Configuração e manutenção de servidores Linux e Windows Server</li>
+          <li>Git/GitHub, Docker, Linux From Scratch (AshiraOS)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title">Habilidades Técnicas</h2>
+      <p class="section-sub">Stacks e ferramentas que uso no dia a dia</p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Linguagens</h3>
+          <ul>
+            <li>PHP <span class="bar" data-level="95"></span></li>
+            <li>Python <span class="bar" data-level="85"></span></li>
+            <li>JavaScript <span class="bar" data-level="75"></span></li>
+            <li>Bash <span class="bar" data-level="80"></span></li>
+            <li>C <span class="bar" data-level="60"></span></li>
+            <li>HTML / CSS <span class="bar" data-level="90"></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>Frameworks & Bibliotecas</h3>
+          <ul>
+            <li>Symfony 6/7 <span class="bar" data-level="90"></span></li>
+            <li>Doctrine DBAL <span class="bar" data-level="85"></span></li>
+            <li>Twig <span class="bar" data-level="90"></span></li>
+            <li>Flask <span class="bar" data-level="70"></span></li>
+            <li>jQuery / Bootstrap <span class="bar" data-level="75"></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>Bancos de Dados</h3>
+          <ul>
+            <li>MySQL / MariaDB <span class="bar" data-level="90"></span></li>
+            <li>SQL Server <span class="bar" data-level="80"></span></li>
+            <li>Procedures / Triggers <span class="bar" data-level="90"></span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3>DevOps & Infra</h3>
+          <ul>
+            <li>Git / GitHub <span class="bar" data-level="90"></span></li>
+            <li>Docker / Compose <span class="bar" data-level="80"></span></li>
+            <li>Linux (Debian, LFS) <span class="bar" data-level="90"></span></li>
+            <li>Windows Server <span class="bar" data-level="85"></span></li>
+            <li>SSH / cron jobs <span class="bar" data-level="85"></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="focus-panel">
+        <h3>Foco dos próximos projetos</h3>
+        <p class="focus-intro">Linguagens e ecossistemas que quero priorizar:</p>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <h4>Fortran</h4>
+            <p>Estudo e desenvolvimento de projetos na linguagem.</p>
+          </article>
+          <article class="focus-card">
+            <h4>PHP</h4>
+            <p>Symfony e frameworks semelhantes para aplicações e sistemas web.</p>
+          </article>
+          <article class="focus-card">
+            <h4>C / C++</h4>
+            <p>Automações e projetos próprios.</p>
+          </article>
+        </div>
+        <p class="focus-note">Python, JavaScript e as demais tecnologias continuam fazendo parte do meu repertório.</p>
+      </div>
+
+      <div class="concepts">
+        <span>Arquitetura de microsserviços</span>
+        <span>Automação de processos</span>
+        <span>ETL</span>
+        <span>Infraestrutura como código</span>
+        <span>Design responsivo</span>
+        <span>Segurança em Linux</span>
+        <span>APIs REST</span>
+        <span>ODBC</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA -->
+  <section class="section" id="experiencia">
+    <div class="container">
+      <h2 class="section-title">Experiência</h2>
+      <p class="section-sub">Trajetória profissional</p>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <header>
+            <h3>Desenvolvedor Pleno — Grupo Pasquini</h3>
+            <span class="period">Período atual · Brusque, SC</span>
+          </header>
+          <p>
+            Atuação no desenvolvimento de sistemas internos, integrações e
+            automações para processos do Grupo Pasquini, conectando aplicações
+            web, dados corporativos e o ERP TOTVS Moda.
+          </p>
+          <ul>
+            <li>Desenvolvimento de aplicações internas para gestão fiscal por setores, acompanhamento de pedidos de fornecedores e automação de atualização de tabelas de preço.</li>
+            <li>ETLs em Python para sincronização de dados entre Oracle e PostgreSQL, com processamento em lotes e registro das execuções.</li>
+            <li>Três aplicações integradas à API TOTVS Moda (faturamento de pedidos de compra): <strong>~3h manuais → ~2min por 100 pedidos</strong>.</li>
+            <li>Integrações com API TOTVS Moda e rotinas/scripts na plataforma TOTVS.</li>
+            <li>Sistema de leitura/digitalização de Fichas de Informação Técnica.</li>
+            <li>Integração entre CAD 3D Lectra e bancos internos.</li>
+            <li>Criação de instalador padronizado para o driver ODBC 23 Oracle e configuração de conexões com bancos corporativos.</li>
+            <li>Gestão de instâncias SQL Server, relatórios em Excel via ODBC e deploy em Windows Server 2012.</li>
+            <li>Impressoras térmicas (Zebra, Argox, Avery) e etiquetas em ZPL2, BPLB, PPLA, BPLA.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-dot"></div>
+          <header>
+            <h3>Desenvolvedor | Administrador de Sistemas</h3>
+            <span class="period">2023 – 2024 · Projetos próprios</span>
+          </header>
+          <p>
+            Pesquisa e desenvolvimento do <strong>AshiraOS</strong> (Linux From
+            Scratch), administração de servidores Linux e criação de sistemas de
+            automação e gestão.
+          </p>
+          <ul>
+            <li>Geração automática de cobranças (API Asaas) e serviço próprio de e-mail.</li>
+            <li>MySQL/MariaDB com procedures, triggers, functions e views.</li>
+            <li>Aplicações web full stack com foco em integração e melhoria de processos.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section section-alt" id="projetos">
+    <div class="container">
+      <h2 class="section-title">Projetos em Destaque</h2>
+      <p class="section-sub">Coisas que construí e me orgulho</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Portal Pasquini — Gestão de Pedidos</h3>
+          <p class="project-tag">Projeto profissional · Grupo Pasquini</p>
+          <p>
+            Aplicação web para acompanhar pedidos de fornecedores: consulta e
+            filtragem, controle de status e entrega, consulta de NF-e e
+            exportação de relatórios em CSV e PDF. Integra APIs externas para
+            reunir dados de pedidos, fornecedores e documentos fiscais.
+          </p>
+          <p>
+            Também conta com rotinas de console para importar dados e atualizar
+            pedidos, além de autenticação, perfis de acesso e gestão de usuários.
+          </p>
+          <p class="project-stack">PHP · Symfony · Doctrine · Twig · JavaScript · Docker</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Automação de Pedidos e Tabelas de Preço</h3>
+          <p class="project-tag">Projeto profissional · Grupo Pasquini</p>
+          <p>
+            Aplicação Symfony que automatiza etapas de consulta e atualização
+            de pedidos. Um fluxo consulta os itens do pedido, aplica uma nova
+            tabela de preços, busca os valores correspondentes e atualiza os
+            preços dos produtos pela integração com APIs do ERP.
+          </p>
+          <p class="project-stack">PHP · Symfony · APIs REST · JavaScript · Twig</p>
+        </article>
+
+        <article class="project-card">
+          <h3>ETL Oracle → PostgreSQL</h3>
+          <p class="project-tag">Projeto profissional · Grupo Pasquini</p>
+          <p>
+            Scripts Python para extrair e sincronizar dados entre Oracle e
+            PostgreSQL, incluindo informações fiscais, manifestações e dados
+            auxiliares. O processamento em lotes, as gravações idempotentes e
+            os registros de desempenho ajudam a acompanhar as execuções.
+          </p>
+          <p class="project-stack">Python · Oracle · PostgreSQL · ODBC</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Controle de Notas — Gestão Fiscal por Setores</h3>
+          <p class="project-tag">Projeto profissional · Grupo Pasquini</p>
+          <p>
+            Aplicação web para registrar e acompanhar documentos fiscais entre
+            setores. Desenvolvida com PHP e Symfony, usa PostgreSQL e integra-se
+            ao ERP TOTVS Moda por APIs REST. A arquitetura modular coordena a
+            aplicação web com leitores especializados em Python e programas em C
+            para extração de dados e OCR de documentos.
+          </p>
+          <p>
+            Inclui fluxo de transferência com histórico, consulta e relatórios
+            por setor, processamento de notas e boletos, integração com rotinas
+            de compras e notificações por e-mail processadas em segundo plano.
+          </p>
+          <p class="project-stack">PHP · Symfony · PostgreSQL · Python · C · Docker Compose</p>
+        </article>
+
+        <article class="project-card">
+          <h3>MAGI — Pipeline de Avaliação Clínica Inteligente</h3>
+          <p class="project-tag">Projeto Acadêmico</p>
+          <p>
+            Sistema de pipeline médico baseado em arquitetura de microsserviços
+            (Melchior, Balthasar, Casper), orquestrado via Docker Compose.
+            Backend em Python (Flask) com comunicação HTTP, retry automático,
+            dashboard web e API RESTful.
+          </p>
+          <a href="https://github.com/REVIVUM/magi" target="_blank" rel="noopener">github.com/REVIVUM/magi →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Controle Financeiro — Symfony</h3>
+          <p class="project-tag">Projeto de Estudos</p>
+          <p>
+            Aplicação web para gestão de despesas pessoais com Symfony 6/7,
+            PHP 8+, Doctrine DBAL, Twig e MySQL. Login com hash, dashboard,
+            gastos fixos e inserção via formulário (Post/Redirect/Get).
+          </p>
+          <a href="https://github.com/ashiratart/finaceiro" target="_blank" rel="noopener">github.com/ashiratart/finaceiro →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>AshiraOS — Sistema Operacional Personalizado</h3>
+          <p class="project-tag">Projeto Pessoal</p>
+          <p>
+            Sistema operacional baseado em Linux From Scratch (LFS), com foco em
+            aprendizado profundo, customização e performance.
+          </p>
+          <a href="https://github.com/ashiratart/AshiraOS" target="_blank" rel="noopener">github.com/ashiratart/AshiraOS →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMAÇÃO + IDIOMAS -->
+  <section class="section" id="formacao">
+    <div class="container">
+      <h2 class="section-title">Formação & Idiomas</h2>
+      <p class="section-sub">Estudos e línguas</p>
+
+      <div class="two-col">
+        <div class="formation-box">
+          <h3>Formação Acadêmica</h3>
+          <p><strong>Engenharia Biomédica</strong> — em andamento<br />
+            UNINTER — Brasil</p>
+          <h4>Cursos Técnicos</h4>
+          <ul>
+            <li>Desenvolvimento Web</li>
+            <li>Suporte Técnico em Informática</li>
+            <li>Design Gráfico</li>
+          </ul>
+        </div>
+
+        <div class="formation-box">
+          <h3>Idiomas</h3>
+          <ul class="languages">
+            <li><span>Português</span> — Nativo <span class="bar" data-level="100"></span></li>
+            <li><span>Espanhol</span> — Intermediário / Avançado <span class="bar" data-level="75"></span></li>
+            <li><span>Inglês Técnico</span> — Leitura e escrita <span class="bar" data-level="70"></span></li>
+            <li><span>Japonês</span> — Leitura/escrita, conversação básica <span class="bar" data-level="45"></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section-alt" id="contato">
+    <div class="container">
+      <h2 class="section-title">Contato</h2>
+      <p class="section-sub">Vamos conversar?</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:acaciomarianosilvadebrito@gmail.com">
+          <span class="icon">✉</span>
+          <strong>E-mail</strong>
+          <span>acaciomarianosilvadebrito@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/5599982507211" target="_blank" rel="noopener">
+          <span class="icon">☎</span>
+          <strong>WhatsApp / Tel</strong>
+          <span>+55 99 98250-7211</span>
+        </a>
+        <a class="contact-card" href="https://github.com/ashiratart" target="_blank" rel="noopener">
+          <span class="icon">⌘</span>
+          <strong>GitHub</strong>
+          <span>github.com/ashiratart</span>
+        </a>
+        <a class="contact-card" href="https://linkedin.com/in/acacio-mariano" target="_blank" rel="noopener">
+          <span class="icon">in</span>
+          <strong>LinkedIn</strong>
+          <span>linkedin.com/in/acacio-mariano</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Acacio Mariano Silva de Brito — feito com HTML, CSS e JS puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
