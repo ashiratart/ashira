@@ -1,0 +1,56 @@
+services:
+  php-image:
+    build:
+      context: ./docker/php
+    image: ashira-sandbox/php:latest
+    entrypoint: ["/bin/true"]
+
+  c-image:
+    build:
+      context: ./docker/c
+    image: ashira-sandbox/c:latest
+    entrypoint: ["/bin/true"]
+
+  cpp-image:
+    build:
+      context: ./docker/cpp
+    image: ashira-sandbox/cpp:latest
+    entrypoint: ["/bin/true"]
+
+  fortran-image:
+    build:
+      context: ./docker/fortran
+    image: ashira-sandbox/fortran:latest
+    entrypoint: ["/bin/true"]
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/api/Dockerfile
+    environment:
+      SANDBOX_HOST: 0.0.0.0
+      SANDBOX_TIMEOUT: "15"
+      SANDBOX_ALLOWED_ORIGIN: ""
+      SANDBOX_TMP_ROOT: /tmp/ashira-sandbox
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /tmp/ashira-sandbox:/tmp/ashira-sandbox
+    depends_on:
+      php-image:
+        condition: service_completed_successfully
+      c-image:
+        condition: service_completed_successfully
+      cpp-image:
+        condition: service_completed_successfully
+      fortran-image:
+        condition: service_completed_successfully
+
+  web:
+    build:
+      context: ..
+      dockerfile: sandbox/docker/web/Dockerfile
+    ports:
+      - "8081:80"
+    depends_on:
+      api:
+        condition: service_started

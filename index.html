@@ -21,6 +21,7 @@
       <nav class="menu" id="menu">
         <a href="#sobre">Sobre</a>
         <a href="#skills">Habilidades</a>
+        <a href="#terminal">Terminal</a>
         <a href="#experiencia">Experiência</a>
         <a href="#projetos">Projetos</a>
         <a href="#formacao">Formação</a>
@@ -53,6 +54,56 @@
       </div>
     </div>
     <div class="hero-glow"></div>
+  </section>
+
+  <!-- TERMINAL INTERATIVO -->
+  <section class="section section-alt" id="terminal">
+    <div class="container">
+      <h2 class="section-title">Terminal Interativo</h2>
+      <p class="section-sub">Experimente um subconjunto seguro das linguagens</p>
+
+      <div class="code-terminal" id="codeTerminal">
+        <header class="terminal-toolbar">
+          <div class="terminal-lights" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="terminal-language">
+            <label for="terminalLanguage">Linguagem</label>
+            <select id="terminalLanguage">
+              <option value="php">PHP</option>
+              <option value="c">C</option>
+              <option value="cpp">C++</option>
+              <option value="fortran">Fortran</option>
+            </select>
+          </div>
+          <span class="terminal-mode">sandbox Docker</span>
+        </header>
+
+        <div class="terminal-body">
+          <div class="terminal-editor">
+            <div class="terminal-line-number" id="terminalLineNumbers">1</div>
+            <textarea id="terminalCode" spellcheck="false" aria-label="Código para executar"></textarea>
+          </div>
+          <div class="terminal-output" aria-live="polite">
+            <div class="terminal-output-label">SAÍDA</div>
+            <pre id="terminalOutput">Selecione uma linguagem e execute o exemplo.</pre>
+          </div>
+        </div>
+
+        <footer class="terminal-actions">
+          <span class="terminal-hint">Ctrl/⌘ + Enter para executar</span>
+          <div>
+            <button class="terminal-button terminal-button-ghost" id="terminalClear" type="button">Limpar</button>
+            <button class="terminal-button terminal-button-run" id="terminalRun" type="button">Executar <span>→</span></button>
+          </div>
+        </footer>
+      </div>
+
+      <p class="terminal-note">
+        O código é compilado e executado em um container isolado e descartável,
+        sem acesso à rede. Limite de 10 linhas não vazias.
+      </p>
+    </div>
   </section>
 
   <!-- SOBRE -->
